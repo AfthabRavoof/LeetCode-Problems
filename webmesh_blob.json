@@ -1,0 +1,7 @@
+{
+  "ciphertext": "64227c2f7a2a7c2d4c07020c5b526b06515102086b52430502080c0d6a190710690b00114352433c09050a074f",
+  "description": "Encrypted master payload. Protected with repeating-key XOR stream cipher.",
+  "format": "hex",
+  "length": 45,
+  "status": "ready"
+}
